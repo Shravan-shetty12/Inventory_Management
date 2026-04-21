@@ -16,7 +16,7 @@ app.use(express.json());
 const cors = require("cors");
 app.use(cors());
 // MongoDB Connection
-mongoose.connect("mongodb://127.0.0.1:27017/inventory")
+mongoose.connect("mongodb+srv://shravanshetty1210_db_user:inventory26@cluster0.phn5db0.mongodb.net/Inventory_management")
   .then(() => console.log("MongoDB connected"))
   .catch(err => console.log(err));
 
